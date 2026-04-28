@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roomix</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, serif;
+}
+body {
+    background: #f5f5f5;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+.header {
+    background: white;
+    padding: 10px 0;
+}
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.menu {
+    display: flex;
+    gap: 100px;
+    list-style: none;
+}
+.menu a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+.menu a:hover {
+    color: #1abc9c;
+}
+.logo h1 {
+    color: #1abc9c;
+}
+.btn {
+    background: #1abc9c;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.hero {
+    background: linear-gradient(135deg, #1abc9c, #48c9b0);
+    padding: 80px 0;
+    color: white;
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+}
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+.hero-text p {
+    margin-bottom: 30px;
+}
+.hero-btn {
+    background: #f4d03f;
+    border: none;
+    padding: 15px 100px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: #1abc9c;
+    transition: 0.5s;
+}
+.hero-btn:hover {
+    transform: scale(1.1);
+}
+.hero-img img {
+    width: 100%;
+}
+.services {
+    padding: 80px 0;
+}
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #1abc9c;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    transition: 0.5s;
+
+}
+.card img {
+    width: 100%;
+    border-radius: 20px;
+    height: 200px
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.card button {
+    margin-top: 20px;
+    background: #f4d03f;
+    border: none;
+    padding: 15px 50px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.features {
+    padding: 70px 0;
+    background: white;
+}
+.features-grid {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+.feature h3 {
+    color: #1abc9c;
+    margin-bottom: 10px;
+}
+.footer {
+    background: #1abc9c;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+.footer p {
+    margin: 5px 0;
+}
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+</style>
+</head>
+<body>
+<header class="header">
+    <div class="container nav">
+        <div class="logo">
+            <h1>Roomix</h1>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">Товары</a></li>
+                <li><a href="#">О нас</a></li>
+            </ul>
+        </nav>
+        <button class="btn">Каталог</button>
+    </div>
+</header>
+<main>
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <h1>Товары для дома</h1>
+            <p>Удобные и стильные решения для интерьера</p>
+            <button class="hero-btn">Смотреть</button>
+        </div>
+        <div class="hero-img">
+            <img src="https://via.placeholder.com/400x300" alt="">
+        </div>
+    </div>
+</section>
+<section class="services">
+    <div class="container">
+        <h2 class="section-title">Товары</h2>
+        <div class="services-grid">
+            <div class="card">
+                <img src="https://img.freepik.com/premium-photo/old-table-lamp-isolated-white-background-object-with-clipping-path_501761-2294.jpg">
+                <h3>Лампа</h3>
+                <button>Купить</button>
+            </div>
+            <div class="card">
+                <img src="https://st3.depositphotos.com/1203063/17867/i/450/depositphotos_178678642-stock-photo-blue-armchair-isolated-white-background.jpg">
+                <h3>Кресло</h3>
+                <button>Купить</button>
+            </div>
+            <div class="card">
+                <img src="https://nordicdesign.ru/wp-content/uploads/2020/08/sibast-N3-table-oak-white-oil.jpg">
+                <h3>Стол</h3>
+                <button>Купить</button>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF3-UVCMugRpIFPr1-jSn0oxMDZayQmPqt9w&s">
+                <h3>Тумба</h3>
+                <button>Купить</button>
+            </div>
+            <div class="card">
+                <img src="https://nordicdesign.ru/wp-content/uploads/2020/09/sibast-xlibris-shelf-natural-oil-oak-2-1.jpg">
+                <h3>Полка</h3>
+                <button>Купить</button>
+            </div>
+            <div class="card">
+                <img src="https://img.freepik.com/premium-photo/decorative-flowers-plants-interior-isolated-white-background-3d-illustration-cg-re_375001-14470.jpg">
+                <h3>Декор</h3>
+                <button>Купить</button>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="features">
+    <div class="container features-grid">
+        <div class="feature">
+            <h3>Доставка</h3>
+            <p>Быстро привозим заказы</p>
+        </div>
+        <div class="feature">
+            <h3>Качество</h3>
+            <p>Проверенные товары</p>
+        </div>
+        <div class="feature">
+            <h3>Поддержка</h3>
+            <p>Поможем с выбором</p>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="footer">
+    <div class="container">
+        <p>Roomix</p>
+        <p>Товары для дома</p>
+        <p>Контакты: roomix@mail.com</p>
+    </div>
+</footer>
+</body>
+</html>
